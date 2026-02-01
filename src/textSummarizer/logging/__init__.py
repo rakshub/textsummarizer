@@ -3,7 +3,7 @@ import sys
 import logging
 
 log_dir="logs"
-logging_str='[%(acstime)s:%(levelname)s: %(module)s: %(message)s]'
+logging_str='[%(asctime)s:%(levelname)s: %(module)s: %(message)s]'
 
 log_filepath=os.path.join(log_dir,"continuos_logs.log")
 
@@ -17,3 +17,5 @@ logging.basicConfig(
         logging.StreamHandler(sys.stdout)
     ]
 )
+
+logger=logging.getLogger("summarizerlogger")
